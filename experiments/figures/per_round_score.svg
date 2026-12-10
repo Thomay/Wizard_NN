@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">
+<style>
+:root{--surface:#ffffff;--ink:#191919;--ink2:#666666;--grid:#e7e7e7;--axis:#c2c2c2;--ref:#9c9c9c;--s0:#257de0;--s1:#f47230;--s2:#00b894;--s3:#f2a600;--s4:#ee7fac;--s5:#008a17;--s6:#6a4ce2;--s7:#ec4647;}
+@media (prefers-color-scheme: dark){:root{--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--ref:#6e6e6e;--s0:#338ced;--s1:#e76624;--s2:#00a888;--s3:#d28e05;--s4:#e24d8b;--s5:#0aac23;--s6:#9887ef;--s7:#eb6263;}}
+text{fill:var(--ink2)} .title{fill:var(--ink);font-size:14px;font-weight:600}
+.grid{stroke:var(--grid);stroke-width:1} .axis{stroke:var(--axis);stroke-width:1}
+.line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.dot{stroke:var(--surface);stroke-width:2} .err{stroke:var(--ink2);stroke-width:1}
+</style>
+<rect width="680" height="400" fill="var(--surface)"/>
+<text class="title" x="16" y="24">Mean score per round, by round size</text>
+<text x="16" y="42">Same cards, same seat; 5,000 test deals, candidate in every seat</text>
+<line x1="16" x2="32" y1="62" y2="62" stroke="var(--s0)" stroke-width="2"/>
+<text x="38" y="66">Neural agent</text>
+<line x1="142" x2="158" y1="62" y2="62" stroke="var(--s1)" stroke-width="2"/>
+<text x="164" y="66">Heuristic agent</text>
+<line class="grid" x1="64" x2="614" y1="352.0" y2="352.0"/>
+<text x="56" y="356.0" text-anchor="end">-10</text>
+<line class="grid" x1="64" x2="614" y1="300.8" y2="300.8"/>
+<text x="56" y="304.8" text-anchor="end">0</text>
+<line class="grid" x1="64" x2="614" y1="249.6" y2="249.6"/>
+<text x="56" y="253.6" text-anchor="end">10</text>
+<line class="grid" x1="64" x2="614" y1="198.4" y2="198.4"/>
+<text x="56" y="202.4" text-anchor="end">20</text>
+<line class="grid" x1="64" x2="614" y1="147.2" y2="147.2"/>
+<text x="56" y="151.2" text-anchor="end">30</text>
+<line class="grid" x1="64" x2="614" y1="96.0" y2="96.0"/>
+<text x="56" y="100.0" text-anchor="end">40</text>
+<line class="axis" x1="64" x2="614" y1="300.8" y2="300.8"/>
+<text x="56" y="84" text-anchor="start">points per round</text>
+<text x="64.0" y="370" text-anchor="middle">1</text>
+<text x="103.3" y="370" text-anchor="middle">2</text>
+<text x="142.6" y="370" text-anchor="middle">3</text>
+<text x="181.9" y="370" text-anchor="middle">4</text>
+<text x="221.1" y="370" text-anchor="middle">5</text>
+<text x="260.4" y="370" text-anchor="middle">6</text>
+<text x="299.7" y="370" text-anchor="middle">7</text>
+<text x="339.0" y="370" text-anchor="middle">8</text>
+<text x="378.3" y="370" text-anchor="middle">9</text>
+<text x="417.6" y="370" text-anchor="middle">10</text>
+<text x="456.9" y="370" text-anchor="middle">11</text>
+<text x="496.1" y="370" text-anchor="middle">12</text>
+<text x="535.4" y="370" text-anchor="middle">13</text>
+<text x="574.7" y="370" text-anchor="middle">14</text>
+<text x="614.0" y="370" text-anchor="middle">15</text>
+<text x="339.0" y="390" text-anchor="middle">cards dealt to each player (round of the game)</text>
+<polyline class="line" points="64.0,209.7 103.3,213.6 142.6,213.6 181.9,211.8 221.1,210.0 260.4,204.3 299.7,199.4 339.0,192.3 378.3,184.9 417.6,177.3 456.9,172.2 496.1,167.0 535.4,157.2 574.7,148.0 614.0,108.7" stroke="var(--s0)"/>
+<circle cx="64.0" cy="209.7" r="7" fill="transparent"><title>Neural agent: 17.8 at 1</title></circle>
+<circle cx="103.3" cy="213.6" r="7" fill="transparent"><title>Neural agent: 17.0 at 2</title></circle>
+<circle cx="142.6" cy="213.6" r="7" fill="transparent"><title>Neural agent: 17.0 at 3</title></circle>
+<circle cx="181.9" cy="211.8" r="7" fill="transparent"><title>Neural agent: 17.4 at 4</title></circle>
+<circle cx="221.1" cy="210.0" r="7" fill="transparent"><title>Neural agent: 17.7 at 5</title></circle>
+<circle cx="260.4" cy="204.3" r="7" fill="transparent"><title>Neural agent: 18.9 at 6</title></circle>
+<circle cx="299.7" cy="199.4" r="7" fill="transparent"><title>Neural agent: 19.8 at 7</title></circle>
+<circle cx="339.0" cy="192.3" r="7" fill="transparent"><title>Neural agent: 21.2 at 8</title></circle>
+<circle cx="378.3" cy="184.9" r="7" fill="transparent"><title>Neural agent: 22.6 at 9</title></circle>
+<circle cx="417.6" cy="177.3" r="7" fill="transparent"><title>Neural agent: 24.1 at 10</title></circle>
+<circle cx="456.9" cy="172.2" r="7" fill="transparent"><title>Neural agent: 25.1 at 11</title></circle>
+<circle cx="496.1" cy="167.0" r="7" fill="transparent"><title>Neural agent: 26.1 at 12</title></circle>
+<circle cx="535.4" cy="157.2" r="7" fill="transparent"><title>Neural agent: 28.0 at 13</title></circle>
+<circle cx="574.7" cy="148.0" r="7" fill="transparent"><title>Neural agent: 29.9 at 14</title></circle>
+<circle cx="614.0" cy="108.7" r="7" fill="transparent"><title>Neural agent: 37.5 at 15</title></circle>
+<circle class="dot" cx="614.0" cy="108.7" r="4" fill="var(--s0)"/>
+<text x="622.0" y="112.7">38</text>
+<polyline class="line" points="64.0,220.0 103.3,235.1 142.6,243.7 181.9,248.4 221.1,252.2 260.4,251.3 299.7,251.8 339.0,248.3 378.3,247.1 417.6,243.2 456.9,243.3 496.1,239.9 535.4,237.5 574.7,239.5 614.0,335.8" stroke="var(--s1)"/>
+<circle cx="64.0" cy="220.0" r="7" fill="transparent"><title>Heuristic agent: 15.8 at 1</title></circle>
+<circle cx="103.3" cy="235.1" r="7" fill="transparent"><title>Heuristic agent: 12.8 at 2</title></circle>
+<circle cx="142.6" cy="243.7" r="7" fill="transparent"><title>Heuristic agent: 11.1 at 3</title></circle>
+<circle cx="181.9" cy="248.4" r="7" fill="transparent"><title>Heuristic agent: 10.2 at 4</title></circle>
+<circle cx="221.1" cy="252.2" r="7" fill="transparent"><title>Heuristic agent: 9.5 at 5</title></circle>
+<circle cx="260.4" cy="251.3" r="7" fill="transparent"><title>Heuristic agent: 9.7 at 6</title></circle>
+<circle cx="299.7" cy="251.8" r="7" fill="transparent"><title>Heuristic agent: 9.6 at 7</title></circle>
+<circle cx="339.0" cy="248.3" r="7" fill="transparent"><title>Heuristic agent: 10.3 at 8</title></circle>
+<circle cx="378.3" cy="247.1" r="7" fill="transparent"><title>Heuristic agent: 10.5 at 9</title></circle>
+<circle cx="417.6" cy="243.2" r="7" fill="transparent"><title>Heuristic agent: 11.3 at 10</title></circle>
+<circle cx="456.9" cy="243.3" r="7" fill="transparent"><title>Heuristic agent: 11.2 at 11</title></circle>
+<circle cx="496.1" cy="239.9" r="7" fill="transparent"><title>Heuristic agent: 11.9 at 12</title></circle>
+<circle cx="535.4" cy="237.5" r="7" fill="transparent"><title>Heuristic agent: 12.4 at 13</title></circle>
+<circle cx="574.7" cy="239.5" r="7" fill="transparent"><title>Heuristic agent: 12.0 at 14</title></circle>
+<circle cx="614.0" cy="335.8" r="7" fill="transparent"><title>Heuristic agent: -6.8 at 15</title></circle>
+<circle class="dot" cx="614.0" cy="335.8" r="4" fill="var(--s1)"/>
+<text x="622.0" y="339.8">-6.8</text>
+</svg>

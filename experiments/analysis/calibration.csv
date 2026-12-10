@@ -1,0 +1,19 @@
+table,bin_from,predicted,actual,rounds
+with 3 heuristic agents,0,7.89,7.18,7960
+with 3 heuristic agents,10,15.97,13.37,94719
+with 3 heuristic agents,20,24.91,20.25,91128
+with 3 heuristic agents,30,34.52,28.06,59996
+with 3 heuristic agents,40,44.33,38.31,32031
+with 3 heuristic agents,50,53.87,49.00,11093
+with 3 heuristic agents,60,63.60,59.81,2368
+with 3 heuristic agents,70,73.65,66.78,416
+with 3 heuristic agents,all,27.10,22.68,300000
+with 3 copies of itself,0,8.12,8.68,6641
+with 3 copies of itself,10,16.07,16.74,93931
+with 3 copies of itself,20,24.94,26.94,91435
+with 3 copies of itself,30,34.51,38.09,60502
+with 3 copies of itself,40,44.30,49.31,32577
+with 3 copies of itself,50,53.93,60.36,12115
+with 3 copies of itself,60,63.42,70.27,2432
+with 3 copies of itself,70,73.24,79.18,282
+with 3 copies of itself,all,27.35,29.77,300000

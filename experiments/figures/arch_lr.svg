@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 747 420" width="747" height="420" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">
+<style>
+:root{--surface:#ffffff;--ink:#191919;--ink2:#666666;--grid:#e7e7e7;--axis:#c2c2c2;--s0:#257de0;--s1:#f47230;--s2:#00b894;--s3:#f2a600;--s4:#ee7fac;--s5:#008a17;--s6:#6a4ce2;--s7:#ec4647;}
+@media (prefers-color-scheme: dark){:root{--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--s0:#338ced;--s1:#e76624;--s2:#00a888;--s3:#d28e05;--s4:#e24d8b;--s5:#0aac23;--s6:#9887ef;--s7:#eb6263;}}
+text{fill:var(--ink2)} .title{fill:var(--ink);font-size:14px;font-weight:600}
+.grid{stroke:var(--grid);stroke-width:1} .axis{stroke:var(--axis);stroke-width:1}
+.line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.dot{stroke:var(--surface);stroke-width:2}
+</style>
+<rect width="747" height="420" fill="var(--surface)"/>
+<text class="title" x="64" y="22">Learning rate (2 × 256 network)</text>
+<text x="64" y="38">Duplicate gain vs heuristic (points per game)</text>
+<line class="grid" x1="64" x2="600" y1="372.0" y2="372.0"/>
+<text x="56" y="376.0" text-anchor="end">-100</text>
+<line class="grid" x1="64" x2="600" y1="252.6" y2="252.6"/>
+<text x="56" y="256.6" text-anchor="end">0</text>
+<line class="grid" x1="64" x2="600" y1="133.1" y2="133.1"/>
+<text x="56" y="137.1" text-anchor="end">100</text>
+<line class="axis" x1="64" x2="600" y1="252.6" y2="252.6"/>
+<line class="axis" x1="64" x2="600" y1="372" y2="372"/>
+<text x="64.0" y="390" text-anchor="middle">0</text>
+<text x="198.0" y="390" text-anchor="middle">0.5</text>
+<text x="332.0" y="390" text-anchor="middle">1</text>
+<text x="466.0" y="390" text-anchor="middle">1.5</text>
+<text x="600.0" y="390" text-anchor="middle">2</text>
+<text x="332.0" y="412" text-anchor="middle">self-play rounds (millions)</text>
+<polygon points="90.8,193.5 117.7,131.4 144.4,164.2 171.2,115.7 198.1,90.2 224.8,114.8 251.6,75.2 278.4,71.5 305.2,113.8 332.1,77.3 358.8,78.6 385.6,81.5 412.5,81.0 439.2,76.2 466.0,83.2 492.8,63.2 519.6,69.4 546.5,62.6 573.2,70.4 600.0,65.6 600.0,83.2 573.2,89.0 546.5,79.7 519.6,88.2 492.8,82.4 466.0,101.9 439.2,94.9 412.5,98.4 385.6,99.2 358.8,96.0 332.1,94.5 305.2,133.2 278.4,90.0 251.6,92.3 224.8,134.6 198.1,108.8 171.2,134.7 144.4,182.5 117.7,150.6 90.8,212.1" fill="var(--s0)" fill-opacity="0.10"/>
+<polyline class="line" points="90.8,202.8 117.7,141.0 144.4,173.3 171.2,125.2 198.1,99.5 224.8,124.7 251.6,83.8 278.4,80.8 305.2,123.5 332.1,85.9 358.8,87.3 385.6,90.3 412.5,89.7 439.2,85.6 466.0,92.5 492.8,72.8 519.6,78.8 546.5,71.1 573.2,79.7 600.0,74.4" stroke="var(--s0)"/>
+<circle cx="90.8" cy="202.8" r="7" fill="transparent"><title>lr 3e-4: 41.6 after 0.100096M rounds</title></circle>
+<circle cx="117.7" cy="141.0" r="7" fill="transparent"><title>lr 3e-4: 93.4 after 0.200192M rounds</title></circle>
+<circle cx="144.4" cy="173.3" r="7" fill="transparent"><title>lr 3e-4: 66.3 after 0.300032M rounds</title></circle>
+<circle cx="171.2" cy="125.2" r="7" fill="transparent"><title>lr 3e-4: 106.6 after 0.400128M rounds</title></circle>
+<circle cx="198.1" cy="99.5" r="7" fill="transparent"><title>lr 3e-4: 128.2 after 0.500224M rounds</title></circle>
+<circle cx="224.8" cy="124.7" r="7" fill="transparent"><title>lr 3e-4: 107.0 after 0.600064M rounds</title></circle>
+<circle cx="251.6" cy="83.8" r="7" fill="transparent"><title>lr 3e-4: 141.3 after 0.70016M rounds</title></circle>
+<circle cx="278.4" cy="80.8" r="7" fill="transparent"><title>lr 3e-4: 143.8 after 0.8M rounds</title></circle>
+<circle cx="305.2" cy="123.5" r="7" fill="transparent"><title>lr 3e-4: 108.0 after 0.900096M rounds</title></circle>
+<circle cx="332.1" cy="85.9" r="7" fill="transparent"><title>lr 3e-4: 139.5 after 1.00019M rounds</title></circle>
+<circle cx="358.8" cy="87.3" r="7" fill="transparent"><title>lr 3e-4: 138.3 after 1.10003M rounds</title></circle>
+<circle cx="385.6" cy="90.3" r="7" fill="transparent"><title>lr 3e-4: 135.8 after 1.20013M rounds</title></circle>
+<circle cx="412.5" cy="89.7" r="7" fill="transparent"><title>lr 3e-4: 136.3 after 1.30022M rounds</title></circle>
+<circle cx="439.2" cy="85.6" r="7" fill="transparent"><title>lr 3e-4: 139.8 after 1.40006M rounds</title></circle>
+<circle cx="466.0" cy="92.5" r="7" fill="transparent"><title>lr 3e-4: 134.0 after 1.50016M rounds</title></circle>
+<circle cx="492.8" cy="72.8" r="7" fill="transparent"><title>lr 3e-4: 150.5 after 1.6M rounds</title></circle>
+<circle cx="519.6" cy="78.8" r="7" fill="transparent"><title>lr 3e-4: 145.5 after 1.7001M rounds</title></circle>
+<circle cx="546.5" cy="71.1" r="7" fill="transparent"><title>lr 3e-4: 151.9 after 1.80019M rounds</title></circle>
+<circle cx="573.2" cy="79.7" r="7" fill="transparent"><title>lr 3e-4: 144.7 after 1.90003M rounds</title></circle>
+<circle cx="600.0" cy="74.4" r="7" fill="transparent"><title>lr 3e-4: 149.2 after 2M rounds</title></circle>
+<circle class="dot" cx="600.0" cy="74.4" r="4" fill="var(--s0)"/>
+<polygon points="90.8,134.5 117.7,101.6 144.4,121.0 171.2,118.3 198.1,97.1 224.8,100.5 251.6,114.2 278.4,97.4 305.2,99.5 332.1,86.6 358.8,88.4 385.6,87.6 412.5,88.4 439.2,76.9 466.0,96.9 492.8,69.4 519.6,69.9 546.5,69.4 573.2,68.0 600.0,67.9 600.0,86.1 573.2,86.9 546.5,88.1 519.6,87.1 492.8,87.5 466.0,114.8 439.2,94.4 412.5,106.2 385.6,107.7 358.8,105.8 332.1,105.4 305.2,116.3 278.4,114.8 251.6,133.5 224.8,120.6 198.1,115.3 171.2,138.0 144.4,139.4 117.7,119.9 90.8,152.2" fill="var(--s1)" fill-opacity="0.10"/>
+<polyline class="line" points="90.8,143.4 117.7,110.8 144.4,130.2 171.2,128.2 198.1,106.2 224.8,110.6 251.6,123.8 278.4,106.1 305.2,107.9 332.1,96.0 358.8,97.1 385.6,97.7 412.5,97.3 439.2,85.6 466.0,105.8 492.8,78.4 519.6,78.5 546.5,78.7 573.2,77.4 600.0,77.0" stroke="var(--s1)"/>
+<circle cx="90.8" cy="143.4" r="7" fill="transparent"><title>lr 1e-3: 91.4 after 0.100096M rounds</title></circle>
+<circle cx="117.7" cy="110.8" r="7" fill="transparent"><title>lr 1e-3: 118.7 after 0.200192M rounds</title></circle>
+<circle cx="144.4" cy="130.2" r="7" fill="transparent"><title>lr 1e-3: 102.5 after 0.300032M rounds</title></circle>
+<circle cx="171.2" cy="128.2" r="7" fill="transparent"><title>lr 1e-3: 104.2 after 0.400128M rounds</title></circle>
+<circle cx="198.1" cy="106.2" r="7" fill="transparent"><title>lr 1e-3: 122.5 after 0.500224M rounds</title></circle>
+<circle cx="224.8" cy="110.6" r="7" fill="transparent"><title>lr 1e-3: 118.9 after 0.600064M rounds</title></circle>
+<circle cx="251.6" cy="123.8" r="7" fill="transparent"><title>lr 1e-3: 107.8 after 0.70016M rounds</title></circle>
+<circle cx="278.4" cy="106.1" r="7" fill="transparent"><title>lr 1e-3: 122.6 after 0.8M rounds</title></circle>
+<circle cx="305.2" cy="107.9" r="7" fill="transparent"><title>lr 1e-3: 121.1 after 0.900096M rounds</title></circle>
+<circle cx="332.1" cy="96.0" r="7" fill="transparent"><title>lr 1e-3: 131.1 after 1.00019M rounds</title></circle>
+<circle cx="358.8" cy="97.1" r="7" fill="transparent"><title>lr 1e-3: 130.2 after 1.10003M rounds</title></circle>
+<circle cx="385.6" cy="97.7" r="7" fill="transparent"><title>lr 1e-3: 129.7 after 1.20013M rounds</title></circle>
+<circle cx="412.5" cy="97.3" r="7" fill="transparent"><title>lr 1e-3: 130.0 after 1.30022M rounds</title></circle>
+<circle cx="439.2" cy="85.6" r="7" fill="transparent"><title>lr 1e-3: 139.8 after 1.40006M rounds</title></circle>
+<circle cx="466.0" cy="105.8" r="7" fill="transparent"><title>lr 1e-3: 122.8 after 1.50016M rounds</title></circle>
+<circle cx="492.8" cy="78.4" r="7" fill="transparent"><title>lr 1e-3: 145.8 after 1.6M rounds</title></circle>
+<circle cx="519.6" cy="78.5" r="7" fill="transparent"><title>lr 1e-3: 145.7 after 1.7001M rounds</title></circle>
+<circle cx="546.5" cy="78.7" r="7" fill="transparent"><title>lr 1e-3: 145.5 after 1.80019M rounds</title></circle>
+<circle cx="573.2" cy="77.4" r="7" fill="transparent"><title>lr 1e-3: 146.6 after 1.90003M rounds</title></circle>
+<circle cx="600.0" cy="77.0" r="7" fill="transparent"><title>lr 1e-3: 147.0 after 2M rounds</title></circle>
+<circle class="dot" cx="600.0" cy="77.0" r="4" fill="var(--s1)"/>
+<polygon points="90.8,335.8 117.7,236.7 144.4,156.2 171.2,129.8 198.1,117.9 224.8,120.0 251.6,92.8 278.4,92.1 305.2,99.6 332.1,83.4 358.8,82.6 385.6,81.4 412.5,80.0 439.2,79.1 466.0,77.1 492.8,76.4 519.6,69.1 546.5,69.0 573.2,71.0 600.0,76.8 600.0,96.4 573.2,88.9 546.5,86.6 519.6,88.2 492.8,95.1 466.0,96.1 439.2,97.7 412.5,97.4 385.6,98.2 358.8,100.8 332.1,101.1 305.2,116.5 278.4,109.6 251.6,110.2 224.8,136.8 198.1,134.8 171.2,146.1 144.4,174.9 117.7,254.5 90.8,354.7" fill="var(--s2)" fill-opacity="0.10"/>
+<polyline class="line" points="90.8,345.3 117.7,245.6 144.4,165.6 171.2,138.0 198.1,126.4 224.8,128.4 251.6,101.5 278.4,100.9 305.2,108.0 332.1,92.3 358.8,91.7 385.6,89.8 412.5,88.7 439.2,88.4 466.0,86.6 492.8,85.7 519.6,78.7 546.5,77.8 573.2,79.9 600.0,86.6" stroke="var(--s2)"/>
+<circle cx="90.8" cy="345.3" r="7" fill="transparent"><title>lr 1e-4: -77.6 after 0.100096M rounds</title></circle>
+<circle cx="117.7" cy="245.6" r="7" fill="transparent"><title>lr 1e-4: 5.8 after 0.200192M rounds</title></circle>
+<circle cx="144.4" cy="165.6" r="7" fill="transparent"><title>lr 1e-4: 72.8 after 0.300032M rounds</title></circle>
+<circle cx="171.2" cy="138.0" r="7" fill="transparent"><title>lr 1e-4: 95.9 after 0.400128M rounds</title></circle>
+<circle cx="198.1" cy="126.4" r="7" fill="transparent"><title>lr 1e-4: 105.7 after 0.500224M rounds</title></circle>
+<circle cx="224.8" cy="128.4" r="7" fill="transparent"><title>lr 1e-4: 104.0 after 0.600064M rounds</title></circle>
+<circle cx="251.6" cy="101.5" r="7" fill="transparent"><title>lr 1e-4: 126.5 after 0.70016M rounds</title></circle>
+<circle cx="278.4" cy="100.9" r="7" fill="transparent"><title>lr 1e-4: 127.0 after 0.8M rounds</title></circle>
+<circle cx="305.2" cy="108.0" r="7" fill="transparent"><title>lr 1e-4: 121.0 after 0.900096M rounds</title></circle>
+<circle cx="332.1" cy="92.3" r="7" fill="transparent"><title>lr 1e-4: 134.2 after 1.00019M rounds</title></circle>
+<circle cx="358.8" cy="91.7" r="7" fill="transparent"><title>lr 1e-4: 134.7 after 1.10003M rounds</title></circle>
+<circle cx="385.6" cy="89.8" r="7" fill="transparent"><title>lr 1e-4: 136.3 after 1.20013M rounds</title></circle>
+<circle cx="412.5" cy="88.7" r="7" fill="transparent"><title>lr 1e-4: 137.2 after 1.30022M rounds</title></circle>
+<circle cx="439.2" cy="88.4" r="7" fill="transparent"><title>lr 1e-4: 137.4 after 1.40006M rounds</title></circle>
+<circle cx="466.0" cy="86.6" r="7" fill="transparent"><title>lr 1e-4: 138.9 after 1.50016M rounds</title></circle>
+<circle cx="492.8" cy="85.7" r="7" fill="transparent"><title>lr 1e-4: 139.7 after 1.6M rounds</title></circle>
+<circle cx="519.6" cy="78.7" r="7" fill="transparent"><title>lr 1e-4: 145.6 after 1.7001M rounds</title></circle>
+<circle cx="546.5" cy="77.8" r="7" fill="transparent"><title>lr 1e-4: 146.3 after 1.80019M rounds</title></circle>
+<circle cx="573.2" cy="79.9" r="7" fill="transparent"><title>lr 1e-4: 144.5 after 1.90003M rounds</title></circle>
+<circle cx="600.0" cy="86.6" r="7" fill="transparent"><title>lr 1e-4: 138.9 after 2M rounds</title></circle>
+<circle class="dot" cx="600.0" cy="86.6" r="4" fill="var(--s2)"/>
+<line x1="616" x2="630" y1="56" y2="56" stroke="var(--s0)" stroke-width="2"/>
+<text x="636" y="60">lr 3e-4 (149)</text>
+<line x1="616" x2="630" y1="76" y2="76" stroke="var(--s1)" stroke-width="2"/>
+<text x="636" y="80">lr 1e-3 (147)</text>
+<line x1="616" x2="630" y1="96" y2="96" stroke="var(--s2)" stroke-width="2"/>
+<text x="636" y="100">lr 1e-4 (139)</text>
+</svg>

@@ -1,0 +1,16 @@
+stage depth: 5 trainings of 2000000 rounds, 2 at a time
+  done seed2: duplicate gain +173.3 +/- 2.6 (391 s)
+  done seed3: duplicate gain +147.9 +/- 2.6 (405 s)
+  done h256x256x256x256: duplicate gain +159.3 +/- 2.8 (523 s)
+  done h384x384x384: duplicate gain +177.2 +/- 2.7 (624 s)
+  done bh128x128x128: duplicate gain +163.4 +/- 2.6 (304 s)
+
+| configuration | duplicate gain vs heuristic | win rate | exact bids | training time |
+|---|---|---|---|---|
+| h384x384x384 | +177.2 ± 2.7 | 71.8% | 65.5% | 624 s |
+| seed2 | +173.3 ± 2.6 | 73.3% | 65.3% | 391 s |
+| bh128x128x128 | +163.4 ± 2.6 | 69.5% | 64.2% | 304 s |
+| h256x256x256x256 | +159.3 ± 2.8 | 69.0% | 63.8% | 523 s |
+| seed3 | +147.9 ± 2.6 | 66.1% | 62.6% | 405 s |
+
+results written to /home/thomas/perso/TIPE/experiments/runs/depth/results.csv

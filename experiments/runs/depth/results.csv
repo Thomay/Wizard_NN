@@ -1,0 +1,6 @@
+name,deals,score,score_se,opponents,margin,margin_se,dup,dup_se,win,win_se,bid_exact,bid_exact_opp,train_seconds,config
+seed2,2000,326.630,1.096,161.986,164.644,1.207,173.260,1.343,0.73346,0.00489,0.65305,0.51853,391,"play-hidden=256,256,256 bid-hidden=128,128 lr=3e-4 bid-lr=3e-4 batch=256 bid-batch=64 epsilon=0.05 bid-epsilon=0.05 lr-end=0.1 epsilon-end=1 seed=2"
+seed3,2000,301.265,1.119,162.043,139.222,1.181,147.895,1.349,0.66150,0.00514,0.62610,0.51853,405,"play-hidden=256,256,256 bid-hidden=128,128 lr=3e-4 bid-lr=3e-4 batch=256 bid-batch=64 epsilon=0.05 bid-epsilon=0.05 lr-end=0.1 epsilon-end=1 seed=3"
+h256x256x256x256,2000,312.645,1.157,161.159,151.486,1.228,159.275,1.405,0.68971,0.00503,0.63832,0.51853,523,"play-hidden=256,256,256,256 bid-hidden=128,128 lr=3e-4 bid-lr=3e-4 batch=256 bid-batch=64 epsilon=0.05 bid-epsilon=0.05 lr-end=0.1 epsilon-end=1"
+h384x384x384,2000,330.592,1.137,171.386,159.206,1.227,177.222,1.365,0.71832,0.00494,0.65517,0.51853,624,"play-hidden=384,384,384 bid-hidden=128,128 lr=3e-4 bid-lr=3e-4 batch=256 bid-batch=64 epsilon=0.05 bid-epsilon=0.05 lr-end=0.1 epsilon-end=1"
+bh128x128x128,2000,316.770,1.122,164.563,152.207,1.190,163.400,1.329,0.69508,0.00499,0.64171,0.51853,304,"play-hidden=256,256,256 bid-hidden=128,128,128 lr=3e-4 bid-lr=3e-4 batch=256 bid-batch=64 epsilon=0.05 bid-epsilon=0.05 lr-end=0.1 epsilon-end=1"

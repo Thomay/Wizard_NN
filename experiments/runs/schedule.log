@@ -1,0 +1,18 @@
+stage schedule: 6 trainings of 2000000 rounds, 2 at a time
+  done lrconst_eps0.05: duplicate gain +129.4 +/- 2.6 (367 s)
+  done lrconst_eps0.01: duplicate gain +103.3 +/- 2.7 (388 s)
+  done lrconst_eps0.1to0.01: duplicate gain +123.6 +/- 2.7 (510 s)
+  done lrdecay_eps0.05: duplicate gain +153.9 +/- 2.7 (562 s)
+  done lrdecay_eps0.01: duplicate gain +108.8 +/- 2.8 (606 s)
+  done lrdecay_eps0.1to0.01: duplicate gain +126.3 +/- 2.7 (551 s)
+
+| configuration | duplicate gain vs heuristic | win rate | exact bids | training time |
+|---|---|---|---|---|
+| lrdecay_eps0.05 | +153.9 ± 2.7 | 67.5% | 63.4% | 562 s |
+| lrconst_eps0.05 | +129.4 ± 2.6 | 59.4% | 60.0% | 367 s |
+| lrdecay_eps0.1to0.01 | +126.3 ± 2.7 | 58.3% | 60.5% | 551 s |
+| lrconst_eps0.1to0.01 | +123.6 ± 2.7 | 57.9% | 59.8% | 510 s |
+| lrdecay_eps0.01 | +108.8 ± 2.8 | 52.8% | 58.1% | 606 s |
+| lrconst_eps0.01 | +103.3 ± 2.7 | 50.2% | 57.6% | 388 s |
+
+results written to /home/thomas/perso/TIPE/experiments/runs/schedule/results.csv

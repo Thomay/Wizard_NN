@@ -1,0 +1,28 @@
+stage data: 11 trainings of 2000000 rounds, 2 at a time
+  done b128: duplicate gain +158.4 +/- 2.7 (436 s)
+  done ep2: duplicate gain +145.7 +/- 2.7 (675 s)
+  done b1024: duplicate gain +150.6 +/- 2.7 (609 s)
+  done rpi64: duplicate gain +158.3 +/- 2.7 (826 s)
+  done rpi1024: duplicate gain +150.1 +/- 2.7 (556 s)
+  done bh256x256: duplicate gain +164.0 +/- 2.7 (550 s)
+  done tanh: duplicate gain +141.3 +/- 2.6 (978 s)
+  done eps0.1: duplicate gain +180.5 +/- 2.6 (451 s)
+  done eps0.2: duplicate gain +171.1 +/- 2.7 (444 s)
+  done avg0.9999: duplicate gain +168.9 +/- 2.7 (441 s)
+  done lrend0.01: duplicate gain +168.9 +/- 2.6 (423 s)
+
+| configuration | duplicate gain vs heuristic | win rate | exact bids | training time |
+|---|---|---|---|---|
+| eps0.1 | +180.5 ± 2.6 | 74.0% | 66.5% | 451 s |
+| eps0.2 | +171.1 ± 2.7 | 74.1% | 65.8% | 444 s |
+| lrend0.01 | +168.9 ± 2.6 | 71.4% | 64.6% | 423 s |
+| avg0.9999 | +168.9 ± 2.7 | 72.1% | 64.8% | 441 s |
+| bh256x256 | +164.0 ± 2.7 | 69.3% | 64.3% | 550 s |
+| b128 | +158.4 ± 2.7 | 68.2% | 64.3% | 436 s |
+| rpi64 | +158.3 ± 2.7 | 66.9% | 63.7% | 826 s |
+| b1024 | +150.6 ± 2.7 | 65.1% | 63.1% | 609 s |
+| rpi1024 | +150.1 ± 2.7 | 66.1% | 62.8% | 556 s |
+| ep2 | +145.7 ± 2.7 | 65.0% | 63.1% | 675 s |
+| tanh | +141.3 ± 2.6 | 60.0% | 62.4% | 978 s |
+
+results written to /home/thomas/perso/TIPE/experiments/runs/data/results.csv

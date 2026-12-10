@@ -1,0 +1,28 @@
+stage arch: 11 trainings of 2000000 rounds, 2 at a time
+  done h512x512_lr1e-3: duplicate gain +146.5 +/- 2.6 (517 s)
+  done h512x512_lr3e-4: duplicate gain +151.7 +/- 2.7 (688 s)
+  done h256x256x256_lr3e-4: duplicate gain +175.9 +/- 2.7 (410 s)
+  done h256x256x256_lr1e-3: duplicate gain +155.4 +/- 2.7 (293 s)
+  done h256x256_lr3e-4: duplicate gain +152.8 +/- 2.7 (290 s)
+  done h256x256_lr1e-3: duplicate gain +146.9 +/- 2.6 (235 s)
+  done h128x128_lr1e-3: duplicate gain +104.5 +/- 2.8 (144 s)
+  done h128x128_lr3e-4: duplicate gain +144.0 +/- 2.7 (158 s)
+  done seed2: duplicate gain +146.6 +/- 2.6 (293 s)
+  done h256x256_lr1e-4: duplicate gain +141.8 +/- 2.6 (336 s)
+  done seed3: duplicate gain +158.5 +/- 2.7 (206 s)
+
+| configuration | duplicate gain vs heuristic | win rate | exact bids | training time |
+|---|---|---|---|---|
+| h256x256x256_lr3e-4 | +175.9 ± 2.7 | 73.7% | 65.5% | 410 s |
+| seed3 | +158.5 ± 2.7 | 66.6% | 63.9% | 206 s |
+| h256x256x256_lr1e-3 | +155.4 ± 2.7 | 66.8% | 63.1% | 293 s |
+| h256x256_lr3e-4 | +152.8 ± 2.7 | 66.9% | 63.6% | 290 s |
+| h512x512_lr3e-4 | +151.7 ± 2.7 | 65.0% | 62.7% | 688 s |
+| h256x256_lr1e-3 | +146.9 ± 2.6 | 64.7% | 62.5% | 235 s |
+| seed2 | +146.6 ± 2.6 | 63.6% | 62.7% | 293 s |
+| h512x512_lr1e-3 | +146.5 ± 2.6 | 63.3% | 62.5% | 517 s |
+| h128x128_lr3e-4 | +144.0 ± 2.7 | 63.4% | 62.0% | 158 s |
+| h256x256_lr1e-4 | +141.8 ± 2.6 | 62.7% | 62.1% | 336 s |
+| h128x128_lr1e-3 | +104.5 ± 2.8 | 52.0% | 58.5% | 144 s |
+
+results written to /home/thomas/perso/TIPE/experiments/runs/arch/results.csv

@@ -1,0 +1,10 @@
+stage final: 2 trainings of 10000000 rounds, 2 at a time
+  done seed2: duplicate gain +188.6 +/- 2.7 (1887 s)
+  done seed1: duplicate gain +188.2 +/- 2.7 (1921 s)
+
+| configuration | duplicate gain vs heuristic | win rate | exact bids | training time |
+|---|---|---|---|---|
+| seed2 | +188.6 ± 2.7 | 75.2% | 66.5% | 1887 s |
+| seed1 | +188.2 ± 2.7 | 74.5% | 65.9% | 1921 s |
+
+results written to /home/thomas/perso/TIPE/experiments/runs/final/results.csv

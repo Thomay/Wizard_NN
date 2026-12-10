@@ -1,0 +1,24 @@
+players=4 rounds=10000000 play_hidden=256x256x256 bid_hidden=128x128 activation=relu lr=0.0003 bid_lr=0.0003 lr_end=0.1 batch=256 bid_batch=64 rounds_per_iter=256 epochs=1 epsilon=0.1 bid_epsilon=0.1 epsilon_end=1 reward_scale=0.01 weight_avg=0 seed=2 init=none threads=8
+card-play network: 254774 parameters, bidding network: 34325 parameters
+        0 rounds       0s | loss bid 0.0000 play 0.0000 | vs heuristic: score -289.3, margin -437.2, duplicate -442.1 +/- 7.7, win  0.0%, exact bids 22.8%
+   500224 rounds     103s | loss bid 0.0317 play 0.0336 | vs heuristic: score  285.8, margin +119.1, duplicate +133.0 +/- 7.4, win 58.1%, exact bids 62.2%
+  1000192 rounds     195s | loss bid 0.0291 play 0.0302 | vs heuristic: score  287.5, margin +126.3, duplicate +134.7 +/- 7.9, win 60.3%, exact bids 61.6%
+  1500160 rounds     283s | loss bid 0.0285 play 0.0291 | vs heuristic: score  328.2, margin +157.3, duplicate +175.4 +/- 7.5, win 70.7%, exact bids 65.5%
+  2000128 rounds     368s | loss bid 0.0282 play 0.0287 | vs heuristic: score  323.5, margin +157.8, duplicate +170.7 +/- 7.8, win 72.1%, exact bids 64.9%
+  2500096 rounds     460s | loss bid 0.0279 play 0.0281 | vs heuristic: score  320.1, margin +154.4, duplicate +167.3 +/- 7.7, win 69.6%, exact bids 64.8%
+  3000064 rounds     588s | loss bid 0.0276 play 0.0279 | vs heuristic: score  317.1, margin +152.2, duplicate +164.3 +/- 7.9, win 69.5%, exact bids 63.8%
+  3500032 rounds     728s | loss bid 0.0273 play 0.0274 | vs heuristic: score  324.6, margin +160.8, duplicate +171.8 +/- 7.8, win 71.2%, exact bids 65.5%
+  4000000 rounds     868s | loss bid 0.0272 play 0.0274 | vs heuristic: score  341.5, margin +168.5, duplicate +188.7 +/- 7.6, win 74.7%, exact bids 66.3%
+  4500224 rounds     982s | loss bid 0.0268 play 0.0268 | vs heuristic: score  325.7, margin +153.2, duplicate +172.9 +/- 7.3, win 67.7%, exact bids 64.5%
+  5000192 rounds    1068s | loss bid 0.0266 play 0.0266 | vs heuristic: score  334.7, margin +165.9, duplicate +181.9 +/- 7.2, win 72.4%, exact bids 66.0%
+  5500160 rounds    1148s | loss bid 0.0263 play 0.0262 | vs heuristic: score  342.1, margin +172.0, duplicate +189.2 +/- 7.2, win 74.6%, exact bids 66.3%
+  6000128 rounds    1230s | loss bid 0.0263 play 0.0262 | vs heuristic: score  322.0, margin +154.6, duplicate +169.2 +/- 7.9, win 70.8%, exact bids 63.7%
+  6500096 rounds    1311s | loss bid 0.0260 play 0.0258 | vs heuristic: score  333.5, margin +159.5, duplicate +180.7 +/- 7.4, win 72.5%, exact bids 64.9%
+  7000064 rounds    1394s | loss bid 0.0257 play 0.0254 | vs heuristic: score  344.6, margin +169.9, duplicate +191.8 +/- 7.5, win 73.0%, exact bids 66.7%
+  7500032 rounds    1476s | loss bid 0.0255 play 0.0251 | vs heuristic: score  346.9, margin +173.7, duplicate +194.0 +/- 7.6, win 76.3%, exact bids 66.9%
+  8000000 rounds    1559s | loss bid 0.0253 play 0.0249 | vs heuristic: score  337.8, margin +165.9, duplicate +185.0 +/- 8.5, win 73.2%, exact bids 65.6%
+  8500224 rounds    1643s | loss bid 0.0252 play 0.0248 | vs heuristic: score  334.3, margin +161.7, duplicate +181.5 +/- 7.9, win 70.4%, exact bids 65.5%
+  9000192 rounds    1723s | loss bid 0.0251 play 0.0245 | vs heuristic: score  343.5, margin +171.6, duplicate +190.7 +/- 8.2, win 75.0%, exact bids 66.2%
+  9500160 rounds    1805s | loss bid 0.0247 play 0.0240 | vs heuristic: score  344.5, margin +168.1, duplicate +191.7 +/- 7.2, win 75.9%, exact bids 66.1%
+ 10000000 rounds    1887s | loss bid 0.0246 play 0.0238 | vs heuristic: score  343.6, margin +173.3, duplicate +190.8 +/- 8.0, win 74.8%, exact bids 66.4%
+done in 1887 s (self-play 230 s, learning 1654 s, evaluation 2 s); best duplicate gain vs heuristic during training: +194.0

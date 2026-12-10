@@ -1,0 +1,10 @@
+# Build outputs
+bin/
+build/
+*.o
+
+# Training runs: keep logs and results, not the intermediate models
+experiments/runs/**/*.bin
+*.tmp
+
+__pycache__/

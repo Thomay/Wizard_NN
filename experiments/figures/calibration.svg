@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">
+<style>
+:root{--surface:#ffffff;--ink:#191919;--ink2:#666666;--grid:#e7e7e7;--axis:#c2c2c2;--ref:#9c9c9c;--s0:#257de0;--s1:#f47230;--s2:#00b894;--s3:#f2a600;--s4:#ee7fac;--s5:#008a17;--s6:#6a4ce2;--s7:#ec4647;}
+@media (prefers-color-scheme: dark){:root{--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--ref:#6e6e6e;--s0:#338ced;--s1:#e76624;--s2:#00a888;--s3:#d28e05;--s4:#e24d8b;--s5:#0aac23;--s6:#9887ef;--s7:#eb6263;}}
+text{fill:var(--ink2)} .title{fill:var(--ink);font-size:14px;font-weight:600}
+.grid{stroke:var(--grid);stroke-width:1} .axis{stroke:var(--axis);stroke-width:1}
+.line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.dot{stroke:var(--surface);stroke-width:2} .err{stroke:var(--ink2);stroke-width:1}
+</style>
+<rect width="680" height="400" fill="var(--surface)"/>
+<text class="title" x="16" y="24">Does the bidding network know what its bid is worth?</text>
+<text x="16" y="42">10-point bins of predicted score, at least 200 rounds each; gray line = perfect</text>
+<line x1="16" x2="32" y1="62" y2="62" stroke="var(--s0)" stroke-width="2"/>
+<text x="38" y="66">with 3 heuristic agents</text>
+<line x1="219" x2="235" y1="62" y2="62" stroke="var(--s1)" stroke-width="2"/>
+<text x="241" y="66">with 3 copies of itself</text>
+<line class="grid" x1="64" x2="656" y1="352.0" y2="352.0"/>
+<text x="56" y="356.0" text-anchor="end">0</text>
+<line class="grid" x1="64" x2="656" y1="300.8" y2="300.8"/>
+<text x="56" y="304.8" text-anchor="end">20</text>
+<line class="grid" x1="64" x2="656" y1="249.6" y2="249.6"/>
+<text x="56" y="253.6" text-anchor="end">40</text>
+<line class="grid" x1="64" x2="656" y1="198.4" y2="198.4"/>
+<text x="56" y="202.4" text-anchor="end">60</text>
+<line class="grid" x1="64" x2="656" y1="147.2" y2="147.2"/>
+<text x="56" y="151.2" text-anchor="end">80</text>
+<line class="grid" x1="64" x2="656" y1="96.0" y2="96.0"/>
+<text x="56" y="100.0" text-anchor="end">100</text>
+<line class="axis" x1="64" x2="656" y1="352.0" y2="352.0"/>
+<text x="56" y="84" text-anchor="start">actual mean round score (points)</text>
+<text x="64.0" y="370" text-anchor="middle">0</text>
+<text x="212.0" y="370" text-anchor="middle">20</text>
+<text x="360.0" y="370" text-anchor="middle">40</text>
+<text x="508.0" y="370" text-anchor="middle">60</text>
+<text x="656.0" y="370" text-anchor="middle">80</text>
+<text x="360.0" y="390" text-anchor="middle">predicted round score of the chosen bid (points)</text>
+<polyline points="117.1,149.3 117.1,149.3" fill="none" stroke="var(--ref)" stroke-width="1"/>
+<polyline class="line" points="122.4,333.6 182.2,317.8 248.4,300.2 319.4,280.2 392.0,253.9 462.6,226.6 534.7,198.9 609.0,181.0" stroke="var(--s0)"/>
+<circle cx="122.4" cy="333.6" r="7" fill="transparent"><title>with 3 heuristic agents: 7.2 at 7.88721</title></circle>
+<circle cx="182.2" cy="317.8" r="7" fill="transparent"><title>with 3 heuristic agents: 13.4 at 15.9736</title></circle>
+<circle cx="248.4" cy="300.2" r="7" fill="transparent"><title>with 3 heuristic agents: 20.2 at 24.9127</title></circle>
+<circle cx="319.4" cy="280.2" r="7" fill="transparent"><title>with 3 heuristic agents: 28.1 at 34.5165</title></circle>
+<circle cx="392.0" cy="253.9" r="7" fill="transparent"><title>with 3 heuristic agents: 38.3 at 44.3273</title></circle>
+<circle cx="462.6" cy="226.6" r="7" fill="transparent"><title>with 3 heuristic agents: 49.0 at 53.8705</title></circle>
+<circle cx="534.7" cy="198.9" r="7" fill="transparent"><title>with 3 heuristic agents: 59.8 at 63.6048</title></circle>
+<circle cx="609.0" cy="181.0" r="7" fill="transparent"><title>with 3 heuristic agents: 66.8 at 73.6506</title></circle>
+<circle class="dot" cx="609.0" cy="181.0" r="4" fill="var(--s0)"/>
+<polyline class="line" points="124.1,329.8 182.9,309.1 248.5,283.0 319.4,254.5 391.8,225.8 463.1,197.5 533.3,172.1 606.0,149.3" stroke="var(--s1)"/>
+<circle cx="124.1" cy="329.8" r="7" fill="transparent"><title>with 3 copies of itself: 8.7 at 8.12115</title></circle>
+<circle cx="182.9" cy="309.1" r="7" fill="transparent"><title>with 3 copies of itself: 16.7 at 16.0669</title></circle>
+<circle cx="248.5" cy="283.0" r="7" fill="transparent"><title>with 3 copies of itself: 26.9 at 24.9353</title></circle>
+<circle cx="319.4" cy="254.5" r="7" fill="transparent"><title>with 3 copies of itself: 38.1 at 34.5104</title></circle>
+<circle cx="391.8" cy="225.8" r="7" fill="transparent"><title>with 3 copies of itself: 49.3 at 44.2997</title></circle>
+<circle cx="463.1" cy="197.5" r="7" fill="transparent"><title>with 3 copies of itself: 60.4 at 53.9299</title></circle>
+<circle cx="533.3" cy="172.1" r="7" fill="transparent"><title>with 3 copies of itself: 70.3 at 63.4213</title></circle>
+<circle cx="606.0" cy="149.3" r="7" fill="transparent"><title>with 3 copies of itself: 79.2 at 73.2422</title></circle>
+<circle class="dot" cx="606.0" cy="149.3" r="4" fill="var(--s1)"/>
+</svg>
