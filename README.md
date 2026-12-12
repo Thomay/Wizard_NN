@@ -1,3 +1,5 @@
+This is a university project from 2024 that I revisited recently.
+
 # Wizard AI
 
 A neural network, written from scratch in C, that learns to play the card game
